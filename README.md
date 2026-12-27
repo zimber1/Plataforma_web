@@ -163,12 +163,3 @@ node run.js
 - Si prefieres que las E2E apunten siempre a la pila real en CI, configura los secrets y permite que `docker compose` arranque la base de datos y servicios en el job `e2e-integration`.
 
 Si quieres que genere un `ci/E2E.md` con pasos detallados (comandos, sección de troubleshooting y ejemplos de logs), lo preparo ahora.
-## Participación de Claudia Espíndola López — QA
-
-Participación en actividades de aseguramiento de calidad del proyecto, con enfoque en:
-
-- Diseño y ejecución de pruebas funcionales y de regresión.
-- Validación de flujos de acceso y navegación protegida.
-- Pruebas E2E con Playwright en módulos como dashboard, productos y ventas.
-- Revisión del manejo de errores del cliente para evitar exponer mensajes técnicos internos del servidor.
-- Documentación de hallazgos y seguimiento de incidencias mediante GitHub.
